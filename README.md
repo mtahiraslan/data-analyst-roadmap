@@ -288,11 +288,11 @@ Interview Preparation:
 
  ## Contact Me 
 
- [![Twitter Badge](https://img.shields.io/badge/mtahiraslan-follow%20on%20twitter-blue?style=for-the-badge&logo=twitter)](https://twitter.com/aslanmtahir)
+[![X](https://img.shields.io/badge/X-Follow%20me-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aslanmtahir)
 
- [![Linkedin Badge](https://img.shields.io/badge/mtahiraslan-follow%20on%20linkedin-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mtahiraslan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mtahiraslan)
 
- [![Github Badge](https://img.shields.io/badge/mtahiraslan-follow%20on%20github-blue?style=for-the-badge&logo=github)](https://github.com/mtahiraslan)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mtahiraslan)
 
  ## Contribution Guideline
 
