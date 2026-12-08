@@ -4,7 +4,7 @@
 "Companies are collecting large amounts of data and analyzing it to make strategic decisions in various processes within their businesses, which is why there is an increasing demand for data analysts. Additionally, data analysis technology and tools are constantly evolving, which makes data analysts' work more efficient."
 
 ## **Website & Autofill Extension**
-[![Apply to jobs in seconds with Zapply.](apply-fasterbanner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-mtahiraslan)
+[![Apply to jobs in seconds with Zapply.](apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-mtahiraslan)
 Explore Zapply’s website and check out:
 - Our Chrome extension, which autofills job applications in seconds.
 - A dedicated job board featuring the latest openings across various roles.
