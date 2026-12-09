@@ -132,6 +132,7 @@ Six steps of data analysis:
 - [SQL Mode SQL Tutorial](https://mode.com/sql-tutorial/)
 - [SQL Tutorial from tutorialspoint](https://www.tutorialspoint.com/sql/)
 - [SQL Tutorial from Bipp](https://bipp.io/sql-tutorial)
+- [SQL Bun](https://sqlbun.fyi/)
 
 ### Practice & Online Databases
 
